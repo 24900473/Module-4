@@ -1,48 +1,28 @@
-# 🔤 Dictionary-Python Program to Sort a Dictionary by Keys and Values
-
-This Python program demonstrates how to sort a dictionary:
-- Alphabetically by keys
-- Alphabetically by values
-
----
+# Exception Handling in Python: Avoiding Index Errors
 
 ## 🎯 Aim
-
-To write a Python program that sorts a dictionary's:
-- Keys in alphabetical order
-- Values in alphabetical order
-
----
+To write a Python program that handles an **IndexError** when trying to access an element beyond the available range of a list.
 
 ## 🧠 Algorithm
+1. Define a list `list1` with some integer elements.
+2. Use a **try-except** block:
+   - In the `try` block, attempt to access an index that is out of range (e.g., `list1[5]`).
+   - In the `except` block, catch the error and print a custom message `"You're out of list range"`.
+3. Print the result based on whether the index access succeeds or fails.
 
-1. **Start the program.**
-2. **Define** a dictionary with key-value pairs.
-3. **Sort by Keys**:
-   - Use `sorted(dictionary.items())`
-   - Convert the result to a dictionary using `dict()`
-4. **Sort by Values**:
-   - Use `sorted(dictionary.items(), key=lambda item: item[1])`
-   - Convert the result to a dictionary using `dict()`
-5. **Display** the original and sorted dictionaries.
-6. **End the program.**
-
----
-
-## 🧪Program
-Add Code here
+## 🧾 Program
+Add code here
 ```
-data = {'banana': 3, 'apple': 5, 'cherry': 2, 'date': 4}
+list1 = [1, 2, 3, 4]
 
-sorted_by_keys = dict(sorted(data.items())) 
-sorted_by_values = dict(sorted(data.items(), key=lambda item: item[1]))
-
-print("Original dictionary:", data) 
-print("Sorted by keys:", sorted_by_keys) 
-print("Sorted by values:", sorted_by_values)
+try: 
+    print(list1[5]) 
+except IndexError: 
+    print("You're out of list range")
 ```
-## Sample Output
-<img width="1782" height="495" alt="image" src="https://github.com/user-attachments/assets/9620d58a-aa46-4077-bbd9-b4dbdf3db498" />
+## Output
+<img width="1472" height="426" alt="image" src="https://github.com/user-attachments/assets/2369155f-352e-4b80-803d-3331e5ba421d" />
+
 
 ## Result
-Thus To write a Python program that sorts a dictionary's: Keys in alphabetical order Values in alphabetical order Hence the code has been executed successfully.
+Thus To write a Python program that handles an IndexError when trying to access an element beyond the available range of a list. Hence the code has been executed successfully.
